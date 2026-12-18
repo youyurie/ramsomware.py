@@ -1,4 +1,4 @@
-# ramsonware.py
+# ramsomware.py
 > It is a simple ramsonware that works in a controlled environment.
 
 # Ransomware Simples em Python (Lab)
